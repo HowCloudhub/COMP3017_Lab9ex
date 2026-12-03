@@ -107,7 +107,7 @@ fun ContactListScreen(
 @Composable
 fun ContactRow(user: User, onClick: () -> Unit) {
     ListItem(
-        headlineContent = { Text(text = user.name) },
+        headlineContent = { Text(text = "☘ ${user.name}") },
         supportingContent = { Text(text = user.email) },
         modifier = Modifier
             .fillMaxWidth()

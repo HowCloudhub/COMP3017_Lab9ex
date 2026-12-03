@@ -5,6 +5,5 @@ data class Address(
     val suite: String,
     val city: String,
     val zipcode: String,
-    val Geo: String
-
+    val geo: Geo
 )
